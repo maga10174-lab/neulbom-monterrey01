@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>늘봄 게스트하우스 몬테레이</title>
+    
+    <!-- SEO - Search Engine Optimization -->
+    <meta name="description" content="멕시코 몬테레이 최고의 한인 게스트하우스, 늘봄입니다. 편안한 숙소, 맛있는 한식, 공항 픽업 등 출장자와 여행객을 위한 최상의 서비스를 제공합니다. 지금 예약하세요!" />
+    <meta name="keywords" content="몬테레이 게스트하우스, 몬테레이 한인 게스트하우스, 멕시코 몬테레이 숙소, 몬테레이 출장, 몬테레이 한식, 아포다카 숙소, 페스케리아 숙소, 늘봄 게스트하우스" />
+    <meta name="author" content="늘봄 게스트하우스 몬테레이" />
+
+    <!-- Open Graph / Facebook / KakaoTalk -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://neulbom-monterrey.com/" />
+    <meta property="og:title" content="늘봄 게스트하우스 몬테레이 | 봄처럼 따뜻한 쉼" />
+    <meta property="og:description" content="멕시코 몬테레이 출장자와 여행객을 위한 최고의 한인 게스트하우스. 맛있는 한식과 편안한 휴식 공간을 제공합니다." />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?q=80&w=1200&auto=format&fit=crop" /> 
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://neulbom-monterrey.com/" />
+    <meta property="twitter:title" content="늘봄 게스트하우스 몬테레이 | 봄처럼 따뜻한 쉼" />
+    <meta property="twitter:description" content="멕시코 몬테레이 출장자와 여행객을 위한 최고의 한인 게스트하우스. 맛있는 한식과 편안한 휴식 공간을 제공합니다." />
+    <meta property="twitter:image" content="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?q=80&w=1200&auto=format&fit=crop" />
+
+    <!-- PWA -->
+    <link rel="manifest" href="/manifest.webmanifest">
+    <meta name="theme-color" content="#22c55e">
+    <link rel="apple-touch-icon" href="/icon.svg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Noto Sans KR', 'sans-serif'],
+              'pen': ['Nanum Pen Script', 'cursive'],
+            },
+            colors: {
+              primary: {
+                '50': '#f0fdf4',
+                '100': '#dcfce7',
+                '200': '#bbf7d0',
+                '300': '#86efac',
+                '400': '#4ade80',
+                '500': '#22c55e',
+                '600': '#16a34a',
+                '700': '#15803d',
+                '800': '#166534',
+                '900': '#14532d',
+                '950': '#052e16',
+              },
+              secondary: {
+                '50': '#fff7ed',
+                '100': '#ffedd5',
+                '200': '#fed7aa',
+                '300': '#fdba74',
+                '400': '#fb923c',
+                '500': '#f97316',
+                '600': '#ea580c',
+                '700': '#c2410c',
+                '800': '#9a3412',
+                '900': '#7c2d12',
+                '950': '#431407',
+              },
+              privada: '#3b82f6',
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.27.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "firebase/": "https://aistudiocdn.com/firebase@^12.5.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-gray-50 font-sans">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/service-worker.js')
+            .then(registration => {
+              console.log('ServiceWorker registration successful with scope: ', registration.scope);
+            })
+            .catch(err => {
+              console.log('ServiceWorker registration failed: ', err);
+            });
+        });
+      }
+    </script>
+  </body>
+</html>
